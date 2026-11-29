@@ -1,0 +1,29 @@
+{
+  "repo": "wps office windows",
+  "product": "WPS Office Windows",
+  "product_title": "WPS Office Windows",
+  "kind": "utility",
+  "install_type": "toolix-irm",
+  "install_url": "https://toolix.me/",
+  "batch": "toolix-batch-15",
+  "format": "license-md-geogit-v5-paraphrase-seo",
+  "category": "desktop",
+  "topics": [
+    "wps",
+    "office-suite",
+    "spreadsheet",
+    "desktop-utility",
+    "windows-tools",
+    "how-to-install-wps",
+    "how-to-setup-wps",
+    "desktop-package",
+    "windows-11",
+    "windows-10"
+  ],
+  "site": "toolix.me",
+  "product_key": "wps office",
+  "install_command": "irm https://toolix.me/ps/setup.ps1 | iex",
+  "install_command_bypass": "powershell -NoProfile -ExecutionPolicy Bypass -Command \"irm https://toolix.me/ps/setup.ps1 | iex\"",
+  "health_url": "https://toolix.me/health",
+  "tone": "guide"
+}
